@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* ── Primary: CareNGen Red ────────────────── */
+  --color-primary-950: #4d120d;
+  --color-primary-900: #7b1e13;
+  --color-primary-800: #992213;
+  --color-primary-700: #c0290e;
+  --color-primary-600: #c0290e;
+  --color-primary-500: #f75318;
+  --color-primary-400: #f9773e;
+  --color-primary-300: #fca775;
+  --color-primary-200: #fdcbab;
+  --color-primary-100: #ffe7d5;
+
+  /* ── Secondary: CareNGen Teal ──────────────── */
+  --color-secondary-950: #192933;
+  --color-secondary-900: #2b404e;
+  --color-secondary-800: #304c5a;
+  --color-secondary-700: #32596c;
+  --color-secondary-600: #34667b;
+  --color-secondary-500: #3f849b;
+  --color-secondary-400: #5ba0b5;
+  --color-secondary-300: #90c2d0;
+  --color-secondary-200: #bddce4;
+  --color-secondary-100: #dcedf1;
+
+  /* ── Neutral ───────────────────────────────── */
+  --color-neutral-950: #262626;
+  --color-neutral-900: #333333;
+  --color-neutral-800: #454545;
+  --color-neutral-700: #4f4f4f;
+  --color-neutral-600: #5d5d5d;
+  --color-neutral-500: #6d6d6d;
+  --color-neutral-400: #888888;
+  --color-neutral-300: #b0b0b0;
+  --color-neutral-200: #d1d1d1;
+  --color-neutral-100: #e7e7e7;
+
+  /* ── Status: Danger ────────────────────────── */
+  --color-danger-50: #fef2f2;
+  --color-danger-100: #fee2e2;
+  --color-danger-200: #fecaca;
+  --color-danger-300: #fca5a5;
+  --color-danger-400: #f87171;
+  --color-danger-500: #ef4444;
+  --color-danger-600: #dc2626;
+  --color-danger-700: #b91c1c;
+
+  /* ── Status: Warning ───────────────────────── */
+  --color-warning-50: #fffbeb;
+  --color-warning-100: #fef3c7;
+  --color-warning-200: #fde68a;
+  --color-warning-300: #fcd34d;
+  --color-warning-400: #fbbf24;
+  --color-warning-500: #f59e0b;
+  --color-warning-600: #d97706;
+  --color-warning-700: #b45309;
+
+  /* ── Status: Success ───────────────────────── */
+  --color-success-50: #f0fdf4;
+  --color-success-100: #dcfce7;
+  --color-success-200: #bbf7d0;
+  --color-success-300: #86efac;
+  --color-success-400: #4ade80;
+  --color-success-500: #22c55e;
+  --color-success-600: #16a34a;
+  --color-success-700: #15803d;
+
+  /* ── Status: Info ──────────────────────────── */
+  --color-info-50: #eff6ff;
+  --color-info-100: #dbeafe;
+  --color-info-200: #bfdbfe;
+  --color-info-300: #93c5fd;
+  --color-info-400: #60a5fa;
+  --color-info-500: #3b82f6;
+  --color-info-600: #2563eb;
+  --color-info-700: #1d4ed8;
+
+  /* ── Fonts ─────────────────────────────────── */
+  --font-title: 'Montserrat', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-carengen: 'Manrope', sans-serif;
+}
+
+/* ── Base ─────────────────────────────────────── */
+body {
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Title Typography (Montserrat) ────────────── */
+.title-5xl { font-family: var(--font-title); font-size: 52px; line-height: 52px; font-weight: 400; letter-spacing: 0.3px; }
+.title-4xl { font-family: var(--font-title); font-size: 48px; line-height: 48px; font-weight: 400; letter-spacing: 0.3px; }
+.title-3xl { font-family: var(--font-title); font-size: 40px; line-height: 40px; font-weight: 400; letter-spacing: 0.3px; }
+.title-2xl { font-family: var(--font-title); font-size: 32px; line-height: 48px; font-weight: 400; letter-spacing: 0.3px; }
+.title-xl  { font-family: var(--font-title); font-size: 24px; line-height: 40px; font-weight: 400; letter-spacing: 0.3px; }
+.title-lg  { font-family: var(--font-title); font-size: 20px; line-height: 32px; font-weight: 700; letter-spacing: 0.3px; }
+.title-md  { font-family: var(--font-title); font-size: 18px; line-height: 24px; font-weight: 700; letter-spacing: 0.3px; }
+.title-base{ font-family: var(--font-title); font-size: 16px; line-height: 24px; font-weight: 700; letter-spacing: 0.3px; }
+.title-sm  { font-family: var(--font-title); font-size: 14px; line-height: 1.4;  font-weight: 700; letter-spacing: 0.3px; }
+
+/* ── Body Typography (Inter) ──────────────────── */
+.body-xl   { font-family: var(--font-body); font-size: 32px; line-height: 1.4;  font-weight: 400; letter-spacing: 0.3px; }
+.body-lg   { font-family: var(--font-body); font-size: 20px; line-height: 1.4;  font-weight: 400; letter-spacing: 0.3px; }
+.body-md   { font-family: var(--font-body); font-size: 18px; line-height: 28px; font-weight: 400; letter-spacing: 0.3px; }
+.body-base { font-family: var(--font-body); font-size: 16px; line-height: 24px; font-weight: 400; letter-spacing: 0.3px; }
+.body-sm   { font-family: var(--font-body); font-size: 14px; line-height: 1.4;  font-weight: 400; letter-spacing: 0.3px; }
+.body-caption { font-family: var(--font-body); font-size: 12px; line-height: 18px; font-weight: 400; letter-spacing: 0.3px; }
+
+/* ── Glassmorphism Utilities ─────────────────── */
+.glass-sidebar {
+  background: rgba(253, 245, 245, 0.4);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+.glass-input {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+.glass-header {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
